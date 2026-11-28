@@ -1,0 +1,1 @@
+print("Demo of reset in git")
